@@ -1,0 +1,6 @@
+#!/bin/bash
+# Clear Python bytecode cache (__pycache__ dirs, .pyc, .pyo files)
+find . -type d -name "__pycache__" -exec rm -rf {} +
+find . -type f -name "*.pyc" -delete
+find . -type f -name "*.pyo" -delete
+echo "Python cache cleared."
